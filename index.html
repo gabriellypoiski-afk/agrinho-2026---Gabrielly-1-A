@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="pt-BR" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agro Lindo</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&amp;family=Nunito:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    .font-heading { font-family: 'Playfair Display', serif; }
+    .font-body { font-family: 'Nunito', sans-serif; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+    .animate-fade-up { animation: fadeUp 0.8s ease forwards; }
+    .delay-1 { animation-delay: 0.2s; opacity: 0; }
+    .delay-2 { animation-delay: 0.4s; opacity: 0; }
+    .delay-3 { animation-delay: 0.6s; opacity: 0; }
+    .horse-pattern { background-image: radial-gradient(circle at 20% 80%, rgba(34,197,94,0.1) 0%, transparent 50%), radial-gradient(circle at 80% 20%, rgba(22,163,74,0.08) 0%, transparent 50%); }
+  </style>
+  <style>body { box-sizing: border-box; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ <script src="/_sdk/telemetry_sdk.js"></script></head>
+ <body class="h-full font-body bg-stone-50 text-stone-800 overflow-auto">
+  <div id="app" class="w-full h-full">
+   <!-- Nav -->
+   <nav class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-green-100 shadow-sm">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+     <div class="flex items-center gap-3">
+      <div class="w-10 h-10 bg-green-700 rounded-full flex items-center justify-center">
+       <span class="text-white text-lg">🐴</span>
+      </div><span id="nav-title" class="font-heading text-2xl font-bold text-green-800">Agro Lindo</span>
+     </div>
+     <div class="hidden md:flex gap-8 text-sm font-semibold text-stone-600">
+      <a href="#inicio" class="hover:text-green-700 transition">Início</a> <a href="#sobre" class="hover:text-green-700 transition">Sobre</a> <a href="#cavalos" class="hover:text-green-700 transition">Cavalos</a> <a href="#sustentabilidade" class="hover:text-green-700 transition">Sustentabilidade</a> <a href="#quiz" class="hover:text-green-700 transition">Quiz</a> <a href="#contato" class="hover:text-green-700 transition">Contato</a>
+     </div>
+    </div>
+   </nav><!-- Hero -->
+   <section id="inicio" class="relative w-full pt-32 pb-24 px-6 horse-pattern bg-gradient-to-br from-green-900 via-green-800 to-green-950 text-white overflow-hidden">
+    <div class="absolute inset-0 opacity-10">
+     <svg viewbox="0 0 800 400" class="w-full h-full" preserveaspectratio="xMidYMid slice">
+      <path d="M600 350 C580 300 620 250 640 220 C660 190 650 160 630 150 C610 140 600 120 610 100 C620 80 640 70 650 80 C660 90 670 85 665 75 L670 60 C675 55 680 60 678 70 C676 80 680 90 690 85 C695 82 698 78 695 75 M640 220 C620 240 580 260 560 300 C540 340 570 360 600 350 M630 150 C620 155 600 170 590 190 C580 210 570 240 560 300" stroke="white" fill="none" stroke-width="2" />
+     </svg>
+    </div>
+    <div class="relative max-w-5xl mx-auto text-center">
+     <h1 id="hero-heading" class="font-heading text-5xl md:text-7xl font-900 leading-tight animate-fade-up">Agro Forte, Futuro Sustentável</h1>
+     <p id="hero-subtitle" class="mt-6 text-xl md:text-2xl text-green-100 font-light max-w-3xl mx-auto animate-fade-up delay-1">Equilíbrio sustentável entre produção e meio ambiente</p>
+     <div class="mt-10 animate-fade-up delay-2">
+      <a href="#cavalos" class="inline-block bg-white text-green-800 font-bold px-8 py-4 rounded-full shadow-lg hover:shadow-xl hover:scale-105 transition-all"> Conheça Nossos Cavalos </a>
+     </div>
+    </div>
+   </section><!-- Sobre -->
+   <section id="sobre" class="py-20 px-6 bg-white">
+    <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+     <div>
+      <h2 class="font-heading text-4xl font-bold text-green-800 mb-6">Tradição e Sustentabilidade</h2>
+      <p class="text-stone-600 leading-relaxed text-lg mb-4">A <strong>Agro Lindo</strong> é referência na criação responsável de cavalos, unindo tradição pecuária com práticas ambientais regenerativas.</p>
+      <p class="text-stone-600 leading-relaxed">Acreditamos que a produção agropecuária e a preservação do meio ambiente caminham juntas. Nossos animais são criados em pastagens manejadas com técnicas de rotação, garantindo solo saudável e biodiversidade.</p>
+     </div>
+     <div class="bg-gradient-to-br from-green-100 to-green-50 rounded-3xl p-8 flex flex-col items-center justify-center aspect-square">
+      <span class="text-8xl mb-4">🌿</span> <span class="text-6xl">🐎</span>
+      <p class="mt-4 text-green-700 font-semibold text-center">Criação consciente desde 2010</p>
+     </div>
+    </div>
+   </section><!-- Cavalos -->
+   <section id="cavalos" class="py-20 px-6 bg-stone-50">
+    <div class="max-w-6xl mx-auto">
+     <h2 class="font-heading text-4xl font-bold text-green-800 text-center mb-4">Nossos Cavalos</h2>
+     <p class="text-center text-stone-500 mb-12 max-w-2xl mx-auto">Criados com amor, respeito e em harmonia com a natureza</p>
+     <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-white rounded-2xl shadow-md hover:shadow-xl hover:scale-105 transition-all p-6 border-4 border-green-100">
+       <div class="w-full h-48 bg-gradient-to-br from-amber-100 to-amber-50 rounded-xl flex items-center justify-center text-6xl mb-4 animate-pulse">
+        🐴
+       </div>
+       <h3 class="font-heading text-xl font-bold text-green-800">Quarto de Milha</h3>
+       <p class="text-stone-500 mt-2 text-sm">Versáteis e dóceis, ideais para manejo e esporte. Criados em pastagens naturais.</p>
+       <div class="mt-4 flex gap-2">
+        <span class="bg-green-100 text-green-700 text-xs px-3 py-1 rounded-full font-semibold">Manejo</span> <span class="bg-green-100 text-green-700 text-xs px-3 py-1 rounded-full font-semibold">Esporte</span>
+       </div>
+      </div>
+      <div class="bg-white rounded-2xl shadow-md hover:shadow-xl hover:scale-105 transition-all p-6 border-4 border-green-100">
+       <div class="w-full h-48 bg-gradient-to-br from-stone-200 to-stone-100 rounded-xl flex items-center justify-center text-6xl mb-4 animate-pulse">
+        🏇
+       </div>
+       <h3 class="font-heading text-xl font-bold text-green-800">Mangalarga Marchador</h3>
+       <p class="text-stone-500 mt-2 text-sm">Marcha confortável e resistência. Orgulho da equinocultura brasileira.</p>
+       <div class="mt-4 flex gap-2">
+        <span class="bg-green-100 text-green-700 text-xs px-3 py-1 rounded-full font-semibold">Marcha</span> <span class="bg-green-100 text-green-700 text-xs px-3 py-1 rounded-full font-semibold">Trilha</span>
+       </div>
+      </div>
+      <div class="bg-white rounded-2xl shadow-md hover:shadow-xl hover:scale-105 transition-all p-6 border-4 border-green-100">
+       <div class="w-full h-48 bg-gradient-to-br from-yellow-100 to-yellow-50 rounded-xl flex items-center justify-center text-6xl mb-4 animate-pulse">
+        🐎
+       </div>
+       <h3 class="font-heading text-xl font-bold text-green-800">Crioulo</h3>
+       <p class="text-stone-500 mt-2 text-sm">Rusticidade e força. Perfeitos para o trabalho no campo com baixo impacto ambiental.</p>
+       <div class="mt-4 flex gap-2">
+        <span class="bg-green-100 text-green-700 text-xs px-3 py-1 rounded-full font-semibold">Campo</span> <span class="bg-green-100 text-green-700 text-xs px-3 py-1 rounded-full font-semibold">Rústico</span>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Sustentabilidade -->
+   <section id="sustentabilidade" class="py-20 px-6 bg-green-800 text-white">
+    <div class="max-w-5xl mx-auto text-center mb-12">
+     <h2 class="font-heading text-4xl font-bold mb-4">Práticas Sustentáveis</h2>
+     <p class="text-green-200 text-lg">Como equilibramos produção e meio ambiente</p>
+    </div>
+    <div class="max-w-5xl mx-auto grid md:grid-cols-4 gap-6">
+     <div class="bg-green-700/50 rounded-2xl p-6 text-center hover:bg-green-700 transition">
+      <div class="text-4xl mb-3">
+       🌱
+      </div>
+      <h4 class="font-bold mb-2">Pastejo Rotativo</h4>
+      <p class="text-green-200 text-sm">Solo regenerado naturalmente</p>
+     </div>
+     <div class="bg-green-700/50 rounded-2xl p-6 text-center hover:bg-green-700 transition">
+      <div class="text-4xl mb-3">
+       💧
+      </div>
+      <h4 class="font-bold mb-2">Água Reutilizada</h4>
+      <p class="text-green-200 text-sm">Sistema de captação pluvial</p>
+     </div>
+     <div class="bg-green-700/50 rounded-2xl p-6 text-center hover:bg-green-700 transition">
+      <div class="text-4xl mb-3">
+       🌳
+      </div>
+      <h4 class="font-bold mb-2">Áreas Preservadas</h4>
+      <p class="text-green-200 text-sm">40% da propriedade protegida</p>
+     </div>
+     <div class="bg-green-700/50 rounded-2xl p-6 text-center hover:bg-green-700 transition">
+      <div class="text-4xl mb-3">
+       ☀️
+      </div>
+      <h4 class="font-bold mb-2">Energia Solar</h4>
+      <p class="text-green-200 text-sm">100% energia limpa</p>
+     </div>
+    </div>
+   </section><!-- Quiz -->
+   <section id="quiz" class="relative py-20 px-6 bg-gradient-to-b from-green-50 to-green-100 overflow-hidden">
+    <div class="absolute top-0 right-0 w-96 h-96 bg-green-200/20 rounded-full -mr-32 -mt-32"></div>
+    <div class="absolute bottom-0 left-0 w-72 h-72 bg-green-300/20 rounded-full -ml-24 -mb-24"></div>
+    <div class="relative max-w-4xl mx-auto">
+     <h2 id="quiz-title" class="font-heading text-4xl font-bold text-green-800 text-center mb-10">Quiz Cavalos Agro Lindo</h2>
+     <div id="quiz-container" class="bg-white rounded-3xl shadow-2xl p-8 md:p-12 border-4 border-green-200">
+      <div id="quiz-content"></div>
+     </div>
+    </div>
+   </section><!-- Contato -->
+   <section id="contato" class="py-20 px-6 bg-white">
+    <div class="max-w-3xl mx-auto text-center">
+     <h2 class="font-heading text-4xl font-bold text-green-800 mb-4">Entre em Contato</h2>
+     <p class="text-stone-500 mb-10">Quer conhecer nossos cavalos ou saber mais sobre nossas práticas?</p>
+     <form id="contact-form" class="text-left space-y-5">
+      <div>
+       <label for="name" class="block text-sm font-semibold text-stone-700 mb-1">Nome</label> <input type="text" id="name" class="w-full border border-green-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-green-500" placeholder="Seu nome">
+      </div>
+      <div>
+       <label for="email" class="block text-sm font-semibold text-stone-700 mb-1">E-mail</label> <input type="email" id="email" class="w-full border border-green-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-green-500" placeholder="seu@email.com">
+      </div>
+      <div>
+       <label for="message" class="block text-sm font-semibold text-stone-700 mb-1">Mensagem</label> <textarea id="message" rows="4" class="w-full border border-green-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-green-500" placeholder="Sua mensagem..."></textarea>
+      </div><button type="submit" class="w-full bg-green-700 text-white font-bold py-4 rounded-xl hover:bg-green-800 transition shadow-md"> Enviar Mensagem </button>
+      <p id="form-success" class="hidden text-green-700 font-semibold text-center mt-4">✓ Mensagem enviada com sucesso!</p>
+     </form>
+    </div>
+   </section><!-- Footer -->
+   <footer class="bg-green-950 text-green-200 py-10 px-6">
+    <div class="max-w-5xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+     <div class="flex items-center gap-2">
+      <span>🐴</span> <span class="font-heading font-bold text-white">Agro Lindo</span>
+     </div>
+     <p class="text-sm text-green-400">© 2024 Agro Lindo — Agro Forte, Futuro Sustentável</p>
+    </div>
+   </footer>
+  </div>
+  <script>
+    lucide.createIcons();
+
+    // Quiz data
+    const quizData = [
+      {
+        question: "Qual raça de cavalo é conhecida pela sua marcha confortável?",
+        options: ["Quarto de Milha", "Mangalarga Marchador", "Crioulo", "Árabe"],
+        correct: 1
+      },
+      {
+        question: "O Quarto de Milha é ideal para qual atividade?",
+        options: ["Dressagem clássica", "Manejo e esporte", "Salto em altura", "Corrida de velocidade"],
+        correct: 1
+      },
+      {
+        question: "Qual prática sustentável da Agro Lindo usa rotação de pastagens?",
+        options: ["Pastejo rotativo", "Irrigação por gotejamento", "Adubação química", "Desmatamento controlado"],
+        correct: 0
+      },
+      {
+        question: "Que percentual da propriedade Agro Lindo é preservado?",
+        options: ["20%", "30%", "40%", "50%"],
+        correct: 2
+      },
+      {
+        question: "O Crioulo é famoso por sua:",
+        options: ["Velocidade extrema", "Rusticidade e força", "Elegância em saltos", "Beleza física"],
+        correct: 1
+      }
+    ];
+
+    let currentQuestion = 0;
+    let score = 0;
+    let answered = false;
+
+    function renderQuiz() {
+      const container = document.getElementById('quiz-content');
+      
+      if (currentQuestion < quizData.length && !answered) {
+        const q = quizData[currentQuestion];
+        let html = `
+          <div class="mb-8">
+            <div class="flex items-center gap-3 mb-6">
+              <div class="w-10 h-10 bg-green-700 text-white rounded-full flex items-center justify-center font-bold">${currentQuestion + 1}/${quizData.length}</div>
+              <h3 class="font-heading text-2xl font-bold text-green-800">${q.question}</h3>
+            </div>
+            <div class="space-y-3">
+        `;
+        
+        q.options.forEach((option, idx) => {
+          html += `
+            <button onclick="selectAnswer(${idx})" class="w-full text-left p-4 border-3 border-green-200 rounded-xl hover:border-green-500 hover:bg-green-50 transition-all font-semibold text-stone-700 transform hover:scale-102">
+              ${option}
+            </button>
+          `;
+        });
+        
+        html += `</div></div>`;
+        container.innerHTML = html;
+      } else if (currentQuestion >= quizData.length) {
+        const percentage = Math.round((score / quizData.length) * 100);
+        let message = percentage === 100 ? "🏆 Perfeito! Você é um expert em cavalos!" : 
+                      percentage >= 80 ? "🌟 Excelente resultado!" :
+                      percentage >= 60 ? "👍 Bom trabalho! Aprenda mais sobre cavalos." :
+                      "📚 Continue estudando sobre nossa criação!";
+        
+        container.innerHTML = `
+          <div class="text-center py-8">
+            <div class="text-7xl mb-6">${percentage === 100 ? "🏆" : percentage >= 80 ? "🌟" : "👍"}</div>
+            <h3 class="font-heading text-3xl font-bold text-green-800 mb-4">Parabéns!</h3>
+            <p class="text-5xl font-bold text-green-700 mb-2">${score}/${quizData.length}</p>
+            <p class="text-2xl font-bold text-green-600 mb-6">${percentage}%</p>
+            <p class="text-lg text-stone-600 mb-8">${message}</p>
+            <button onclick="resetQuiz()" class="bg-green-700 text-white font-bold px-8 py-4 rounded-xl hover:bg-green-800 transition shadow-lg">
+              Fazer Quiz Novamente
+            </button>
+          </div>
+        `;
+      }
+    }
+
+    function selectAnswer(idx) {
+      const q = quizData[currentQuestion];
+      if (idx === q.correct) score++;
+      
+      answered = true;
+      const container = document.getElementById('quiz-content');
+      let html = `
+        <div class="mb-8">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 bg-green-700 text-white rounded-full flex items-center justify-center font-bold">${currentQuestion + 1}/${quizData.length}</div>
+            <h3 class="font-heading text-2xl font-bold text-green-800">${q.question}</h3>
+          </div>
+          <div class="space-y-3 mb-6">
+      `;
+      
+      q.options.forEach((option, i) => {
+        const isCorrect = i === q.correct;
+        const isSelected = i === idx;
+        const bgColor = isCorrect ? "bg-green-100 border-green-500" : (isSelected ? "bg-red-100 border-red-500" : "border-green-200");
+        const icon = isCorrect ? "✓" : (isSelected ? "✗" : "");
+        
+        html += `
+          <div class="p-4 border-3 ${bgColor} rounded-xl font-semibold text-stone-700">
+            ${icon ? `<span class="font-bold text-lg mr-2">${icon}</span>` : ""}${option}
+          </div>
+        `;
+      });
+      
+      html += `
+          </div>
+          <button onclick="nextQuestion()" class="w-full bg-green-700 text-white font-bold py-4 rounded-xl hover:bg-green-800 transition shadow-lg">
+            ${currentQuestion + 1 === quizData.length ? "Ver Resultado" : "Próxima Pergunta"}
+          </button>
+        </div>
+      `;
+      
+      container.innerHTML = html;
+    }
+
+    function nextQuestion() {
+      currentQuestion++;
+      answered = false;
+      renderQuiz();
+    }
+
+    function resetQuiz() {
+      currentQuestion = 0;
+      score = 0;
+      answered = false;
+      renderQuiz();
+    }
+
+    renderQuiz();
+
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      document.getElementById('form-success').classList.remove('hidden');
+      this.reset();
+      setTimeout(() => document.getElementById('form-success').classList.add('hidden'), 3000);
+    });
+
+    const defaultConfig = {
+      site_title: 'Agro Lindo',
+      hero_heading: 'Agro Forte, Futuro Sustentável',
+      hero_subtitle: 'Equilíbrio sustentável entre produção e meio ambiente',
+      quiz_title: 'Quiz Cavalos Agro Lindo',
+      background_color: '#1a3a2a',
+      surface_color: '#ffffff',
+      text_color: '#1c1917',
+      primary_action_color: '#15803d',
+      secondary_action_color: '#166534'
+    };
+
+    window.elementSdk.init({
+      defaultConfig,
+      onConfigChange: async (config) => {
+        const title = config.site_title || defaultConfig.site_title;
+        const heading = config.hero_heading || defaultConfig.hero_heading;
+        const subtitle = config.hero_subtitle || defaultConfig.hero_subtitle;
+        const quizTitle = config.quiz_title || defaultConfig.quiz_title;
+        const bg = config.background_color || defaultConfig.background_color;
+        const surface = config.surface_color || defaultConfig.surface_color;
+        const text = config.text_color || defaultConfig.text_color;
+        const primary = config.primary_action_color || defaultConfig.primary_action_color;
+        const secondary = config.secondary_action_color || defaultConfig.secondary_action_color;
+        const font = config.font_family || 'Playfair Display';
+        const fontSize = config.font_size || 16;
+
+        document.getElementById('nav-title').textContent = title;
+        document.getElementById('hero-heading').textContent = heading;
+        document.getElementById('hero-subtitle').textContent = subtitle;
+        document.getElementById('quiz-title').textContent = quizTitle;
+
+        const heroSection = document.getElementById('inicio');
+        heroSection.style.background = `linear-gradient(135deg, ${bg}, ${secondary})`;
+
+        document.querySelectorAll('.bg-white, [class*="bg-white"]').forEach(el => {
+          if (el.tagName !== 'NAV') el.style.backgroundColor = surface;
+        });
+
+        document.querySelectorAll('h2, h3, p, span, label').forEach(el => {
+          if (!el.closest('#inicio') && !el.closest('#sustentabilidade') && !el.closest('footer')) {
+            if (el.matches('h2, h3')) el.style.color = secondary;
+            else if (el.matches('p, span, label')) el.style.color = text;
+          }
+        });
+
+        document.querySelectorAll('button[type="submit"], a[href="#cavalos"]').forEach(el => {
+          if (el.tagName === 'A') { el.style.color = secondary; }
+          else { el.style.backgroundColor = primary; }
+        });
+
+        document.querySelectorAll('.font-heading').forEach(el => {
+          el.style.fontFamily = `${font}, serif`;
+        });
+
+        document.querySelectorAll('p, span, label, input, textarea').forEach(el => {
+          el.style.fontSize = `${fontSize}px`;
+        });
+        document.querySelectorAll('h1').forEach(el => el.style.fontSize = `${fontSize * 3}px`);
+        document.querySelectorAll('h2').forEach(el => el.style.fontSize = `${fontSize * 2.2}px`);
+        document.querySelectorAll('h3').forEach(el => el.style.fontSize = `${fontSize * 1.3}px`);
+      },
+      mapToCapabilities: (config) => ({
+        recolorables: [
+          { get: () => config.background_color || defaultConfig.background_color, set: (v) => { config.background_color = v; window.elementSdk.setConfig({ background_color: v }); } },
+          { get: () => config.surface_color || defaultConfig.surface_color, set: (v) => { config.surface_color = v; window.elementSdk.setConfig({ surface_color: v }); } },
+          { get: () => config.text_color || defaultConfig.text_color, set: (v) => { config.text_color = v; window.elementSdk.setConfig({ text_color: v }); } },
+          { get: () => config.primary_action_color || defaultConfig.primary_action_color, set: (v) => { config.primary_action_color = v; window.elementSdk.setConfig({ primary_action_color: v }); } },
+          { get: () => config.secondary_action_color || defaultConfig.secondary_action_color, set: (v) => { config.secondary_action_color = v; window.elementSdk.setConfig({ secondary_action_color: v }); } }
+        ],
+        borderables: [],
+        fontEditable: { get: () => config.font_family || 'Playfair Display', set: (v) => { config.font_family = v; window.elementSdk.setConfig({ font_family: v }); } },
+        fontSizeable: { get: () => config.font_size || 16, set: (v) => { config.font_size = v; window.elementSdk.setConfig({ font_size: v }); } }
+      }),
+      mapToEditPanelValues: (config) => new Map([
+        ['site_title', config.site_title || defaultConfig.site_title],
+        ['hero_heading', config.hero_heading || defaultConfig.hero_heading],
+        ['hero_subtitle', config.hero_subtitle || defaultConfig.hero_subtitle],
+        ['quiz_title', config.quiz_title || defaultConfig.quiz_title]
+      ])
+    });
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a05727c40ab360aa',t:'MTc4MDQxMDYxOQ=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
